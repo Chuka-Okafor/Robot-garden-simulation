@@ -1,0 +1,5 @@
+# No external dependencies required.
+# This project uses Python standard library only:
+#   random, time, os, logging, datetime, pathlib, collections, enum
+#
+# Python 3.8+ recommended.
